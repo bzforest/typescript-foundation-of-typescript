@@ -1,5 +1,9 @@
 function sumEvenNumbers(numbers: number[]): number {
-  //Start Coding Here
+    let sum = 0;
+
+    sum = numbers.filter((num) => num % 2 === 0).reduce((acc,cur) => acc+cur, 0)
+    console.log(sum);
+    return sum
 }
 
 console.log(sumEvenNumbers([1, 2, 3, 4, 5, 6])); // 12
